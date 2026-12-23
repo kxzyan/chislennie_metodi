@@ -14,4 +14,4 @@
 | [practika_08](practika_08/) | Якоби и Гаусс — Зейдель | [Отчёт](practika_08/practika_08.md) |
 | [practika_09](practika_09/) | Восстановление значений экспоненты | [Отчёт](practika_09/practika_09.md) |
 
-[На главную](../README.md)
+[Домашние задания](../Homework/) · [Теория](../Teoria/) · [На главную](../README.md)
